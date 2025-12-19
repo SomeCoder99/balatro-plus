@@ -1,4 +1,4 @@
-local mysthic_pack = {
+﻿local mysthic_pack = {
   name = "ミスティックパック",
   text = {
     "最大{C:attention}#1#{}枚から",
@@ -9,7 +9,7 @@ local mysthic_pack = {
 
 local enhancement_tarot_text = {
   "選択した{C:attention}#1#{}枚のカードを",
-  "{C:attention}#2#s{}に",
+  "{C:attention}#2#{}に",
   "強化します",
 }
 
@@ -19,16 +19,16 @@ return {
       b_bplus_purple = {
         name = "パープルデッキ",
         text = {
-          "リロールで{C:attention}ブースターパック{}の",
-          "リロールコストも{C:money}$#1#{}増加",
+          "リロールで{C:attention}ブースターパック{}も更新",
+          "リロールのコストが{C:money}$#1#{}増加",
         },
       },
       b_bplus_illusion = {
         name = "イリュージョンデッキ",
         text = {
-          "カードをプレイすると{C:chips}チップ{}が増加",
+          "プレイするカードの{C:chips}チップ{}が増加",
           "ランダムな{C:attention}#1#{}枚のカードを",
-          "破壊して開始",
+          "破壊した状態で開始",
         },
       },
       b_bplus_jokered = {
@@ -36,25 +36,25 @@ return {
         text = {
           "{C:money}$#1#{}と",
           "{C:attention,T:p_buffoon_jumbo_1}ジャンボバッフーンパック{}",
-          "と{C:attention,T:v_hone}ホーン{}ボウチャーで開始",
+          "と{C:attention,T:v_hone}ホーン{}バウチャーで開始",
         },
       },
       b_bplus_mysthical = {
         name = "ミスティカルデッキ",
         text = {
-          "ブラインド選択時にランダムな",
+          "ブラインド選択時、ランダムな",
           "{C:bplus_sigil}シジル{}カードを生成",
           "{C:inactive}(空きが必要)",
-          "ショップの{C:attention}スロット{}とショップの{C:attention}ブースター",
-          "{C:attention}パック{}のスロットが{C:attention}1{}つ減少",
+          "ショップ{C:attention}スロット{}と{C:attention}ブースターパック{}の",
+          "スロットが{C:attention}1{}つ少ない",
         },
       },
       b_bplus_random = {
         name = "ランダムデッキ",
         text = {
-          "ランダムな{C:attention}ボウチャー{}と",
+          "ランダムな{C:attention}バウチャー{}と",
           "ランダムな{C:blue}コモン{}ジョーカーで開始",
-          "毎ラウンドランダムな{C:blue}ハンド{}",
+          "毎ラウンド{C:blue}ハンド{}がランダムに変化",
         },
       },
     },
@@ -63,9 +63,9 @@ return {
       j_bplus_hungry = {
         name = "ハングリージョーカー",
         text = {
-          "ショップ終了時に{C:attention}フードジョーカー{}を",
-          "破壊して{X:mult,C:white} X#1# {}の{C:mult}マルチ{}を獲得",
-          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} マルチ)",
+          "ショップ終了時、{C:attention}フードジョーカー{}を",
+          "破壊すると{X:mult,C:white} X#1# {}倍率",
+          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} 倍率)",
         },
       },
       j_bplus_blackjack = {
@@ -80,24 +80,24 @@ return {
         name = "計算機",
         text = {
           "プレイしたカードがすべて",
-          "{C:attention}数字カード{} {C:inactive}(2から10){}の場合、",
-          "すべてのプレイしたカードの",
-          "合計を{C:mult}マルチ{}に加算",
+          "{C:attention}数字札{} {C:inactive}(2〜10){}なら、",
+          "プレイしたカードの合計を",
+          "{C:mult}倍率{}に加算",
         },
       },
       j_bplus_space_invader = {
         name = "スペースインベーダー",
         text = {
-          "{C:attention}コンシューマブルスロット{}に",
-          "追加された{C:planet}プラネット{}カードが",
+          "{C:planet}プラネット{}カードが",
+          "{C:attention}消耗品スロット{}に入ると",
           "{C:dark_edition}ネガティブ{}になる",
         },
       },
       j_bplus_treasure_map = {
         name = "宝の地図",
         text = {
-          "{C:attention}#3#{}回発動ごとに",
-          "{C:money}$#1#{}から{C:money}$#2#{}を獲得",
+          "{C:attention}#3#{}回発動するたび、",
+          "{C:money}$#1#{}獲得（最大{C:money}$#2#{}）",
           "{C:inactive}(#4#){}",
         },
       },
@@ -113,8 +113,8 @@ return {
         name = "王冠",
         text = {
           "{C:attention}ロイヤルフラッシュ{}をプレイすると",
-          "{X:mult,C:white} X#1# {}のマルチを獲得",
-          "{C:inactive}(現在 {X:mult,C:white} X#2# {}{C:inactive} マルチ)",
+          "{X:mult,C:white} X#1# {}の倍率を獲得",
+          "{C:inactive}(現在 {X:mult,C:white} X#2# {}{C:inactive} 倍率)",
         },
       },
       j_bplus_pickpocket = {
@@ -148,7 +148,7 @@ return {
         text = {
           "{C:attention}#2#{}を超える残り{C:blue}ハンド{}ごとに",
           "{X:mult,C:white} X#1# {}を付与",
-          "{C:inactive}(現在 {X:mult,C:white} X#3# {C:inactive} マルチ)",
+          "{C:inactive}(現在 {X:mult,C:white} X#3# {C:inactive} 倍率)",
         },
       },
       j_bplus_memory_card = {
@@ -164,15 +164,15 @@ return {
         text = {
           "{C:attention}スチールカード{}が",
           "発動するたびに{X:mult,C:white} X#1# {}を獲得",
-          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} マルチ)",
+          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} 倍率)",
         },
       },
       j_bplus_archeologist = {
         name = "考古学者",
         text = {
-          "{C:attention}フルハンド{}内の",
-          "{C:spades}スペード{}カード1枚ごとに{C:mult}#1#{}マルチを獲得",
-          "{C:inactive}(現在 {C:mult}+#2#{C:inactive} マルチ)",
+          "{C:attention}手札{}の",
+          "{C:spades}スペード{}カード1枚ごとに{C:mult}#1#{}倍率を獲得",
+          "{C:inactive}(現在 {C:mult}+#2#{C:inactive} 倍率)",
         },
       },
       j_bplus_golden_cheese = {
@@ -212,7 +212,7 @@ return {
         name = "UFO",
         text = {
           "{C:attention}ショップ{}終了時に",
-          "{C:attention}コンシューマブルスロット{}にある",
+          "{C:attention}消耗品スロット{}にある",
           "ユニークな{C:planet}プラネット{}カード1枚ごとに",
           "{C:chips}+#1#{}チップを獲得",
           "{C:inactive}(現在 {C:chips}+#2#{C:inactive} チップ)",
@@ -229,8 +229,8 @@ return {
         name = "ジャックポット",
         text = {
           "{C:attention}#3#{}が{C:attention}#2#{}回発動するごとに",
-          "{C:mult}+#1#{}マルチを獲得 {C:inactive}[#5#]",
-          "{C:inactive}(現在 {C:mult}+#4#{C:inactive} マルチ)",
+          "{C:mult}+#1#{}倍率を獲得 {C:inactive}[#5#]",
+          "{C:inactive}(現在 {C:mult}+#4#{C:inactive} 倍率)",
         },
       },
       j_bplus_snowman = {
@@ -263,7 +263,7 @@ return {
           "破棄したカード1枚ごとに{X:mult,C:white} X#1# {}を獲得",
           "{C:blue}ハンド{}をプレイ後に",
           "リセット",
-          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} マルチ)",
+          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} 倍率)",
         },
       },
       j_bplus_fragile = {
@@ -277,7 +277,7 @@ return {
       j_bplus_stone_skipping = {
         name = "石切り",
         text = {
-          "{C:attention}ストーンカード{}が発動すると{X:mult,C:white} X#1# {}マルチを付与",
+          "{C:attention}ストーンカード{}が発動すると{X:mult,C:white} X#1# {}倍率を付与",
           "発動した{C:attention}ストーンカード{}1枚ごとに",
           "{X:mult,C:white} X#2# {}増加",
           "ハンドプレイ後にリセット",
@@ -352,8 +352,8 @@ return {
         text = {
           "ハンドプレイ後、{C:attention}プレイしたカード{}の",
           "最も右側のカードを{C:red}破壊{}して",
-          "{C:mult}+#1#{}マルチを獲得",
-          "{C:inactive}(現在 {C:mult}+#2#{C:inactive} マルチ)",
+          "{C:mult}+#1#{}倍率を獲得",
+          "{C:inactive}(現在 {C:mult}+#2#{C:inactive} 倍率)",
         },
       },
       j_bplus_meteor = {
@@ -367,7 +367,7 @@ return {
       j_bplus_jumbo = {
         name = "ジャンボ",
         text = {
-          "{X:mult,C:white} X#1# {}マルチを付与",
+          "{X:mult,C:white} X#1# {}倍率を付与",
           "ブラインド選択時に{C:attention}空き{}がない場合",
           "最も右側のジョーカーを破壊",
         },
@@ -384,16 +384,16 @@ return {
         name = "殺人者",
         text = {
           "ジョーカーが破壊されると",
-          "{X:mult,C:white} X#1# {}マルチを獲得",
-          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} マルチ)",
+          "{X:mult,C:white} X#1# {}倍率を獲得",
+          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} 倍率)",
         },
       },
       j_bplus_scorched = {
         name = "焦げたジョーカー",
         text = {
           "{C:attention}バーンドカード{}が",
-          "燃やされると{X:mult,C:white} X#1# {}マルチを獲得",
-          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} マルチ)",
+          "燃やされると{X:mult,C:white} X#1# {}倍率を獲得",
+          "{C:inactive}(現在 {X:mult,C:white} X#2# {C:inactive} 倍率)",
         },
       },
       j_bplus_not_found = {
@@ -407,7 +407,7 @@ return {
       j_bplus_puzzle = {
         name = "パズル",
         text = {
-          "{C:attention}スコア{}ハンドに{V:1}#3#{}が",
+          "{C:attention}スコアするハンド{}に{V:1}#3#{}が",
           "{C:attention}#2#{}枚含まれている場合",
           "{C:chips}+#1#{}チップを獲得",
           "{s:0.8}チップ獲得後にカード変更",
@@ -417,16 +417,16 @@ return {
       j_bplus_rgb = {
         name = "RGBジョーカー",
         text = {
-          "スコアハンドに{C:attention}正確に",
+          "スコアするハンドに{C:attention}ちょうど",
           "{C:attention}3{}種類の異なる{C:attention}スート{}が",
-          "含まれている場合{C:mult}+#1#{}マルチ",
+          "含まれている場合{C:mult}+#1#{}倍率",
         },
       },
       j_bplus_newspaper = {
         name = "新聞",
         text = {
           "プレイした{C:attention}#1#{}1枚ごとに",
-          "{C:mult}+#2#{}マルチを付与",
+          "{C:mult}+#2#{}倍率を付与",
           "{s:0.8}ランクは毎ラウンド変更",
         },
       },
@@ -434,7 +434,7 @@ return {
         name = "タイムマシン",
         text = {
           "このカードを売却すると",
-          "{C:attention}#1#{}アンテに",
+          "{C:attention}#1#{}アンティに",
           "移動",
         },
       },
@@ -449,10 +449,10 @@ return {
       j_bplus_in_a_box = {
         name = "箱の中のジョーカー",
         text = {
-          "{C:mult}+#1#{}マルチ",
+          "{C:mult}+#1#{}倍率",
           "または{C:chips}+#2#{}チップ",
           "または{C:money}+#3#{}ドル",
-          "または{X:mult,C:white} X#4# {}マルチを付与",
+          "または{X:mult,C:white} X#4# {}倍率を付与",
         },
       },
       j_bplus_magnetic = {
@@ -484,7 +484,7 @@ return {
       m_bplus_premium = {
         name = "プレミアムカード",
         text = {
-          "{X:mult,C:white} X#1# {}マルチ",
+          "{X:mult,C:white} X#1# {}倍率",
           "#3# {C:money}$#2#",
         },
       },
@@ -499,13 +499,13 @@ return {
         name = "バランスカード",
         text = {
           "このカードの{C:chips}チップ{}と",
-          "{C:mult}マルチ{}を{C:attention}バランス{}",
+          "{C:mult}倍率{}を{C:attention}バランス{}",
         },
       },
       m_bplus_burned = {
         name = "バーンドカード",
         text = {
-          "{X:mult,C:white} X#1# {}マルチ",
+          "{X:mult,C:white} X#1# {}倍率",
           "ラウンド{C:attention}終了時{}に手札に",
           "{C:attention}持っている{}場合、隣接カードを",
           "{C:attention}バーンドカード{}に強化し",
@@ -707,7 +707,7 @@ return {
       tag_bplus_backpack = {
         name = "バックパックタグ",
         text = {
-          "{C:attention}コンシューマブルスロット{}内の",
+          "{C:attention}消耗品スロット{}内の",
           "すべてのカードの{C:dark_edition}ネガティブ{}コピーを生成",
         },
       },
@@ -814,7 +814,7 @@ return {
       c_bplus_sigil_rewind = {
         name = "リワインド",
         text = {
-          "すべての{C:attention}コンシューマブル{}を破壊して",
+          "すべての{C:attention}消耗品{}を破壊して",
           "最後に使用した{C:tarot}タロット{}または",
           "{C:planet}プラネット{}カードのコピーで埋める",
         },
@@ -848,7 +848,7 @@ return {
         name = "グリーンシール",
         text = {
           "{C:green}#1#/#2#{}の確率で",
-          "{X:mult,C:white} X#3# {}マルチ",
+          "{X:mult,C:white} X#3# {}倍率",
         },
       },
 
@@ -889,4 +889,5 @@ return {
     },
   },
 }
+
 
